@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370" role="img" aria-labelledby="title desc">
+<title id="title">michael201110 / workbench</title><desc id="desc">A charcoal drafting-grid banner with a mint wireframe and the words Code, electronics, CAD.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#121e26"/><stop offset="1" stop-color="#090f16"/></linearGradient>
+ <radialGradient id="light"><stop stop-color="#2b675b" stop-opacity=".48"/><stop offset="1" stop-color="#192f36" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#638497" stroke-opacity=".19"/></pattern>
+ <clipPath id="crop"><rect x="1" y="1" width="1198" height="368" rx="25"/></clipPath>
+</defs>
+<g clip-path="url(#crop)">
+ <path fill="url(#bg)" d="M0 0h1200v370H0z"/><ellipse cx="944" cy="172" rx="436" ry="325" fill="url(#light)"/><path fill="url(#grid)" d="M648 0h552v370H648z"/>
+ <g font-family="Consolas, Menlo, monospace"><circle cx="72" cy="67" r="5" fill="#9df3cb"/><text x="91" y="73" fill="#a7bdc4" font-size="17" letter-spacing="4">PERSONAL WORKBENCH</text><text x="70" y="189" fill="#f2f6f7" font-size="78" font-weight="700" letter-spacing="-4">michael<tspan fill="#9df3cb">201110</tspan></text><text x="75" y="242" fill="#bfced3" font-size="25" letter-spacing=".5">Code, electronics &amp; CAD</text><path d="M74 291H627" stroke="#45616b"/><text x="75" y="325" fill="#90adb3" font-size="14" letter-spacing="2.2">SKETCH  /  BUILD  /  TEST  /  REPEAT</text></g>
+ <g fill="none" stroke-linejoin="round">
+ <path d="m730 213 143 82 212-121m-355 39v34l143 82 212-122v-33m-212 121v34" stroke="#4e8b81" opacity=".62" stroke-width="1.4"/>
+ <path d="m730 213 212-122 143 83-212 121z" fill="#153338" fill-opacity=".8" stroke="#82cdb2" stroke-width="2"/>
+ <path d="m779 213 163-94 94 55-163 94zM819 213l123-71 54 32-123 71z" stroke="#467e74"/>
+ <path d="m867 177 77-45 61 35-78 45z" fill="#225855" stroke="#9df3cb" stroke-width="2"/>
+ <path d="m867 177 60 35v43l-60-35z" fill="#173d40" stroke="#9df3cb" stroke-width="2"/>
+ <path d="m927 212 78-45v43l-78 45z" fill="#134a43" stroke="#9df3cb" stroke-width="2"/>
+ <path d="m894 178 50-29 33 19-50 29zM878 192l35 21m-35-9 35 21m29-6 49-28m-49 41 49-28" stroke="#7ad4b1" opacity=".74"/>
+ <path d="M705 126h80l38-22h48m130-26h69l32 19h39m-90 169h47l24-14h29" stroke="#679b94" stroke-dasharray="4 6"/>
+ <g fill="#9df3cb" stroke="#0f2026" stroke-width="2"><circle cx="730" cy="213" r="5"/><circle cx="873" cy="295" r="5"/><circle cx="1085" cy="174" r="5"/><circle cx="942" cy="91" r="5"/></g>
+ </g>
+ <g fill="#a7bdc4" font-family="Consolas, Menlo, monospace" font-size="13" letter-spacing="2"><text x="706" y="114">XY</text><text x="1090" y="86">Z</text><text x="1085" y="291">FIG. 01</text></g>
+</g><rect x="1" y="1" width="1198" height="368" rx="25" fill="none" stroke="#39545e" stroke-width="2"/>
+</svg>
