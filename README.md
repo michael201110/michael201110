@@ -1,6 +1,4 @@
-![michael201110 · Personal workbench · Code, electronics and CAD](workbench.svg)
-
-### Hey, I’m Michael.
+![michael201110 · Code, electronics and CAD](workbench.svg)
 
 I build things that cross between software and hardware. I like writing code, designing boards in KiCad, and modeling parts in Fusion.
 
